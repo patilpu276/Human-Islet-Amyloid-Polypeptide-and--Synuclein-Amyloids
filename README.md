@@ -12,12 +12,6 @@ The molecular dynamics simulations were performed using GROMACSv2022.6.
 
 The software version, force field, simulation parameters, and other computational details are described in the associated research manuscript and relevant supplementary files.
 
-The files provided in this repository are intended to facilitate examination and reproduction of the computational procedures described in the associated publication.
-
-To reproduce the simulations, users should ensure that the required molecular structures, topology files, parameter files, and simulation configurations are available and compatible with their GROMACS installation.
-
-Simulation results may vary depending on software versions, hardware, and simulation settings.
-
 The repository is associated with the research study:
 
 Title: Interplay between Human Islet Amyloid Polypeptide and α-Synuclein Amyloids shows Implications for Parkinson's Disease Risk in Type II Diabetes Mellitus
