@@ -24,7 +24,7 @@ Code and Data Availability
 
 The simulation input files and corresponding computational output data are publicly available in this GitHub repository.
 
-A version of this repository is also archived in Zenodo (10.5281/zenodo.24681072).
+A version of this repository is also archived in Zenodo (https://doi.org/10.5281/zenodo.24720843).
 
 
 
